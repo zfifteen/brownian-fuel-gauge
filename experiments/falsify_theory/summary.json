@@ -1,0 +1,80 @@
+{
+  "overall_verdict": "inconclusive",
+  "brownian_thinning": {
+    "verdict": "supports",
+    "early_window_mean": 2.2708333333333335,
+    "late_window_mean": 0.08333333333333333,
+    "late_minus_early_mean": -2.1875,
+    "late_minus_early_ci_low": -3.0416666666666665,
+    "late_minus_early_ci_high": -1.3739583333333332
+  },
+  "correlated_comparisons": {
+    "overall_verdict": "inconclusive",
+    "per_family": [
+      {
+        "label": "fBm H=0.60",
+        "brownian_mean_total": 4.458333333333333,
+        "correlated_mean_total": 2.0833333333333335,
+        "correlated_minus_brownian_mean": -2.3749999999999996,
+        "correlated_minus_brownian_ci_low": -3.7927083333333327,
+        "correlated_minus_brownian_ci_high": -1.0833333333333335,
+        "verdict": "supports"
+      },
+      {
+        "label": "fBm H=0.70",
+        "brownian_mean_total": 4.458333333333333,
+        "correlated_mean_total": 1.6666666666666667,
+        "correlated_minus_brownian_mean": -2.791666666666666,
+        "correlated_minus_brownian_ci_low": -3.8791666666666664,
+        "correlated_minus_brownian_ci_high": -1.3729166666666663,
+        "verdict": "supports"
+      },
+      {
+        "label": "AR(1) increments rho=0.30",
+        "brownian_mean_total": 4.458333333333333,
+        "correlated_mean_total": 3.8333333333333335,
+        "correlated_minus_brownian_mean": -0.6249999999999996,
+        "correlated_minus_brownian_ci_low": -2.1249999999999996,
+        "correlated_minus_brownian_ci_high": 0.8375000000000015,
+        "verdict": "inconclusive"
+      },
+      {
+        "label": "AR(1) increments rho=0.60",
+        "brownian_mean_total": 4.458333333333333,
+        "correlated_mean_total": 2.2916666666666665,
+        "correlated_minus_brownian_mean": -2.1666666666666665,
+        "correlated_minus_brownian_ci_low": -3.6666666666666665,
+        "correlated_minus_brownian_ci_high": -0.7895833333333332,
+        "verdict": "supports"
+      }
+    ]
+  },
+  "brownian_recovery_descriptive": {
+    "bin_summaries": [
+      {
+        "bin_label": "3-32",
+        "count": 35,
+        "raw_gap_mean": 194.94285714285715,
+        "raw_gap_median": 13.0,
+        "loglog_gap_mean": 0.6229997052193313,
+        "loglog_gap_median": 0.5609164774946708
+      },
+      {
+        "bin_label": "33-368",
+        "count": 24,
+        "raw_gap_mean": 371.7083333333333,
+        "raw_gap_median": 51.5,
+        "loglog_gap_mean": 0.14402532935117418,
+        "loglog_gap_median": 0.06608012117264106
+      },
+      {
+        "bin_label": "369-4096",
+        "count": 26,
+        "raw_gap_mean": 603.8076923076923,
+        "raw_gap_median": 364.0,
+        "loglog_gap_mean": 0.04650495510567142,
+        "loglog_gap_median": 0.020411478893478607
+      }
+    ]
+  }
+}

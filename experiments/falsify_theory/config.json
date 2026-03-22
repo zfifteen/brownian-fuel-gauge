@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "paths": 24,
+  "horizon": 4096,
+  "epsilon": 0.05,
+  "fbm_h": [
+    0.6,
+    0.7
+  ],
+  "ar_rho": [
+    0.3,
+    0.6
+  ],
+  "window_count": 8,
+  "window_width": 256,
+  "recovery_bins": 3,
+  "bootstrap_reps": 200,
+  "window_starts": [
+    3,
+    8,
+    23,
+    64,
+    179,
+    497,
+    1382,
+    3840
+  ]
+}
