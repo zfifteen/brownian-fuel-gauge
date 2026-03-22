@@ -1,4 +1,4 @@
-## The LIL Envelope Is a Budget, Not Just a Boundary
+The LIL Envelope Is a Budget, Not Just a Boundary
 
 A random path like Brownian motion has a hidden "saturation budget" that gets consumed at a rate set by how fast the path oscillates relative to how fast the boundary grows. Most analyses treat the envelope as a passive ceiling that the path merely fails to exceed. But the envelope is actually an active constraint on the rate at which a path can approach that ceiling repeatedly over time.
 
