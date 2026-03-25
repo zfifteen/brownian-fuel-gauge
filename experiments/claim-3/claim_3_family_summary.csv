@@ -1,0 +1,5 @@
+family_group,parameter_name,parameter_value,label,brownian_mean_total_contacts,correlated_mean_total_contacts,correlated_minus_brownian_mean,correlated_minus_brownian_ci_low,correlated_minus_brownian_ci_high,verdict
+fbm,hurst,0.6,fBm H=0.60,4.057291666666667,2.6302083333333335,-1.4270833333333335,-2.0416666666666665,-0.8385416666666665,supports_claim_3
+fbm,hurst,0.7,fBm H=0.70,4.057291666666667,1.90625,-2.151041666666667,-2.729166666666666,-1.5832031250000007,supports_claim_3
+ar1,rho,0.3,AR(1) increments rho=0.30,4.057291666666667,3.6666666666666665,-0.39062500000000044,-1.1249999999999996,0.3072916666666665,inconclusive
+ar1,rho,0.6,AR(1) increments rho=0.60,4.057291666666667,2.375,-1.682291666666667,-2.3072916666666665,-1.1091145833333347,supports_claim_3

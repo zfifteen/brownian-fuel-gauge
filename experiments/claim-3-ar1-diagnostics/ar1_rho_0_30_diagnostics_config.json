@@ -1,0 +1,31 @@
+{
+  "rho": 0.3,
+  "epsilon": 0.05,
+  "diagnostic_seeds": 4,
+  "definitive_seeds": 12,
+  "diagnostic_bootstrap_reps": 600,
+  "definitive_bootstrap_reps": 800,
+  "diagnostic_configs": [
+    {
+      "paths": 192,
+      "horizon": 4096
+    },
+    {
+      "paths": 384,
+      "horizon": 4096
+    },
+    {
+      "paths": 512,
+      "horizon": 4096
+    }
+  ],
+  "chosen_definitive_config": {
+    "paths": 192,
+    "horizon": 4096,
+    "support_rate": 0.5,
+    "challenge_rate": 0.0,
+    "aggregate_ci_low": -1.4257812499999996,
+    "aggregate_ci_high": -0.47135416666666674,
+    "aggregate_verdict": "supports"
+  }
+}

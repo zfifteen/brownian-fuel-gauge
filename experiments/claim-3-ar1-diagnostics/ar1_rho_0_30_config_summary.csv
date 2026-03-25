@@ -1,0 +1,4 @@
+paths,horizon,run_count,support_count,inconclusive_count,challenge_count,support_rate,inconclusive_rate,challenge_rate,mean_ar1_minus_brownian,median_ar1_minus_brownian,aggregate_ci_low,aggregate_ci_high,aggregate_verdict
+192,4096,4,2,2,0,0.5,0.5,0.0,-0.8932291666666666,-0.6979166666666667,-1.4257812499999996,-0.47135416666666674,supports
+384,4096,4,2,2,0,0.5,0.5,0.0,-0.6549479166666667,-0.6080729166666667,-0.94140625,-0.3684895833333335,supports
+512,4096,4,3,1,0,0.75,0.25,0.0,-0.67431640625,-0.6923828125,-0.8916015625,-0.45703125,supports

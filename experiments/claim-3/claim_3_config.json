@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "paths": 192,
+  "horizon": 4096,
+  "epsilon": 0.05,
+  "fbm_h": [
+    0.6,
+    0.7
+  ],
+  "ar_rho": [
+    0.3,
+    0.6
+  ],
+  "bootstrap_reps": 2000,
+  "batch_size": 32
+}
